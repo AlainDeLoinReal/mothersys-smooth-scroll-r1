@@ -1,0 +1,59 @@
+# Smooth Scroll for Linux - Configuration File (modified preset)
+# https://github.com/Wayne6530/smooth-scroll-linux
+# @config_version: 12
+# SPDX-FileCopyrightText: 2025 Wayne6530
+# SPDX-License-Identifier: MIT
+# MotherSys preset changes (2026-12-26); see PRESET.md and UPSTREAM-MIT.txt.
+device_event_debounce_milliseconds = 500
+direct_mode_toggle_key = 70
+device_filter_mode = 0
+device_filter_rules = [
+]
+wheel_passthrough = false
+free_spin_button = 273
+smooth_mode = 2
+wheel_tick_distance = 120
+damping = 2.2
+min_deceleration = 1100
+max_deceleration = 4500
+initial_speed = 500
+speed_factor = 65
+use_reverse_scroll_braking = true
+max_reverse_scroll_braking_microseconds = 100000
+max_reverse_scroll_braking_times = 3
+reverse_scroll_intent_window_microseconds = 200000
+use_mouse_movement_braking = true
+max_mouse_movement_distance = 30
+mouse_movement_window_milliseconds = 20
+mouse_movement_delay_microseconds = 100000
+keyboard_braking_keys = [42, 54]
+keyboard_passthrough_keys = [29, 97, 125, 126]
+drag_view_button = 274
+drag_view_activation_mode = 0
+drag_view_click_timeout_milliseconds = 200
+drag_view_speed = 3
+auto_scroll_button = 0
+auto_scroll_activation_mode = 0
+auto_scroll_axis_mode = 0
+auto_scroll_latch_on_release = true
+auto_scroll_speed_exponent = 1.0
+auto_scroll_wheel_action = 0
+auto_scroll_exit_button_mode = 1
+auto_scroll_deadzone = 8
+auto_scroll_click_timeout_milliseconds = 200
+auto_scroll_speed_factor = 50
+auto_scroll_max_speed = 6000
+tick_interval_microseconds = 2000
+speed_smooth_window_microseconds = 200000
+max_speed_change_lowerbound = 512
+min_speed_change_upperbound = 512
+min_speed_change_ratio = 0.0625
+max_speed_change_ratio = 0.5
+[[profiles]]
+name = "Compatibility"
+wheel_passthrough = true
+free_spin_button = 0
+drag_view_button = 0
+auto_scroll_button = 0
+keyboard_braking_keys = []
+keyboard_passthrough_keys = []
